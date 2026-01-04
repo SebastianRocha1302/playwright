@@ -1,1 +1,5 @@
 steam-profile/
+steam-profile/
+.venv/
+__pycache__/
+.idea/
